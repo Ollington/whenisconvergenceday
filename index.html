@@ -3,41 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Convergence Day</title>
-<meta name="description" content="Find the day your dog's age in human years catches up to yours. Enter both birthdays and your dog's adult weight.">
-<meta property="og:title" content="Convergence Day">
-<meta property="og:description" content="The day your dog's age in human years catches up to yours.">
+<title>When is Convergence Day?</title>
+<meta name="description" content="Your dog ages faster than you. For one day, and one day only, you're the same age. Find yours.">
+<meta property="og:title" content="When is Convergence Day?">
+<meta property="og:description" content="For one day, and one day only, you and your dog are the same age. Find yours.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#f5f5f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141518" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231c1d21'/%3E%3Cpath d='M6 24 L26 8' stroke='%23a9b9da' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpath d='M6 26 C12 12 18 10 26 9' stroke='%23d3a96a' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%233e6a9e'/%3E%3Cpath d='M6 24 L26 8' stroke='%23fdfcf9' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpath d='M6 26 C12 12 18 10 26 9' stroke='%23e3eaf3' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap">
 <style>
 /* Layout: one quiet column on paper. Serif for the moments that matter (title, the date), Inter for everything you operate. Hairlines instead of boxes. */
 :root{
   color-scheme:light;
-  --bg:#f5f5f2; --surface:#fbfbf9; --fg:#1c1d21; --muted:#6c6e73; --line:#dcdcd5;
-  --dog:#9a6a2e; --human:#2f3e5e; --meet:#1c1d21; --grid:#e8e8e2; --tint:#ecebe4;
-  --display:"Instrument Serif",ui-serif,Georgia,"Times New Roman",serif;
-  --body:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --bg:#f7f5f0; --surface:#fdfcf9; --fg:#1d1e22; --muted:#6b6c70; --line:#dedad1;
+  --accent:#3e6a9e; --dog:#3e6a9e; --human:#1d1e22; --meet:#1d1e22; --grid:#ebe7df; --tint:#e3eaf3;
+  --display:"Jost","Futura","Century Gothic",ui-sans-serif,system-ui,sans-serif;
+  --body:"Jost","Futura","Century Gothic",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 @media (prefers-color-scheme: dark){:root{
-  --bg:#141518; --surface:#1b1c20; --fg:#ecebe6; --muted:#9a9ca1; --line:#2d2f34;
-  --dog:#d3a96a; --human:#a9b9da; --meet:#ecebe6; --grid:#24262b; --tint:#24252a; color-scheme:dark}}
+  --bg:#151619; --surface:#1c1d21; --fg:#ecebe6; --muted:#9a9ca1; --line:#2e3035;
+  --accent:#8fb2dc; --dog:#8fb2dc; --human:#ecebe6; --meet:#ecebe6; --grid:#25272c; --tint:#1f2a38; color-scheme:dark}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 [hidden]{display:none!important}
 .wrap{max-width:700px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));padding-block:56px 72px;display:grid;gap:44px}
 .wrap>*{min-width:0}
-h1{font-family:var(--display);font-weight:400;font-size:clamp(2.8rem,9vw,4rem);line-height:.95;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h1{font-family:var(--display);font-weight:500;font-size:clamp(2.8rem,9vw,4rem);line-height:.95;margin:0;letter-spacing:-.015em;text-wrap:balance}
 h1 em{font-style:italic;color:var(--muted)}
 .lede{margin:16px 0 0;color:var(--muted);max-width:50ch}
 form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px 40px}
 fieldset{border:0;margin:0;padding:0;display:grid;gap:18px;min-width:0}
-legend{font-size:.7rem;text-transform:uppercase;letter-spacing:.14em;font-weight:600;color:var(--fg);padding:0;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+legend{font-size:.95rem;font-weight:600;color:var(--fg);padding:0;margin-bottom:14px;display:flex;align-items:center;gap:10px}
 legend i{display:inline-block;width:20px;height:2px}
 label{display:grid;gap:4px;font-size:.78rem;color:var(--muted);font-weight:500}
 input{font:inherit;font-size:1.02rem;color:var(--fg);background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:6px 0 8px;min-width:0;width:100%;transition:border-color .15s}
@@ -49,9 +49,9 @@ button:focus-visible,summary:focus-visible{outline:1px solid var(--fg);outline-o
 .unit input{padding-right:28px}
 .unit span{position:absolute;right:0;top:50%;transform:translateY(-55%);font-size:.85rem;color:var(--muted)}
 .hint{font-weight:400;opacity:.8}
-.eyebrow,.label{font-size:.7rem;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);font-weight:600}
+.eyebrow,.label{font-size:.95rem;color:var(--muted);font-weight:500}
 .answer{display:grid;gap:10px}
-.date{font-family:var(--display);font-weight:400;font-size:clamp(3rem,12vw,4.8rem);line-height:.95;letter-spacing:-.02em;color:var(--fg)}
+.date{font-family:var(--display);font-weight:500;font-size:clamp(3rem,12vw,4.8rem);line-height:.95;letter-spacing:-.02em;color:var(--accent)}
 .sub{color:var(--muted)}
 .sub b{color:var(--fg);font-weight:500}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:18px 28px;margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
@@ -59,7 +59,7 @@ button:focus-visible,summary:focus-visible{outline:1px solid var(--fg);outline-o
 .stat b{font-weight:500;font-size:1.3rem;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
 .stat small{color:var(--muted);font-size:.8rem;line-height:1.35}
 .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:6px}
-button{font:inherit;font-size:.85rem;font-weight:500;color:var(--fg);background:none;border:0;border-bottom:1px solid var(--fg);border-radius:0;padding:2px 0;cursor:pointer}
+button{font:inherit;font-size:.9rem;font-weight:500;color:var(--accent);background:none;border:0;border-bottom:1px solid var(--accent);border-radius:0;padding:2px 0;cursor:pointer}
 button:hover{color:var(--muted);border-bottom-color:var(--muted)}
 .toast{font-size:.82rem;color:var(--muted)}
 .today{display:grid;gap:0}
@@ -70,18 +70,18 @@ svg{display:block;width:100%;height:auto;min-width:520px}
 .legend{display:flex;gap:22px;flex-wrap:wrap;font-size:.82rem;color:var(--muted);margin-bottom:10px}
 .sw{display:inline-block;width:20px;height:2px;vertical-align:middle;margin-right:8px}
 details{border-top:1px solid var(--line);padding-top:22px}
-summary{cursor:pointer;font-family:var(--display);font-size:1.5rem;list-style:none;display:flex;justify-content:space-between;align-items:baseline}
+summary{cursor:pointer;font-family:var(--display);font-weight:500;font-size:1.4rem;list-style:none;display:flex;justify-content:space-between;align-items:baseline}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-family:var(--body);font-size:1.1rem;color:var(--muted)}
+summary::after{content:"+";font-family:var(--body);font-size:1.1rem;color:var(--accent)}
 details[open] summary::after{content:"\2212"}
 .method{display:grid;gap:14px;margin-top:16px;max-width:62ch;color:var(--fg)}
 .method p{margin:0}
 .tbl{overflow-x:auto}
 table{border-collapse:collapse;font-size:.85rem;font-variant-numeric:tabular-nums;min-width:420px;width:100%}
 th,td{padding:6px 10px;text-align:right;border-bottom:1px solid var(--grid)}
-th{font-size:.68rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600;vertical-align:bottom}
+th{font-size:.8rem;color:var(--muted);font-weight:600;vertical-align:bottom}
 th:first-child,td:first-child{text-align:left;padding-left:0}
-td.on,th.on{background:var(--tint);color:var(--fg);font-weight:600}
+td.on,th.on{background:var(--tint);color:var(--accent);font-weight:600}
 .err{color:var(--dog)}
 @media (prefers-reduced-motion: no-preference){.date{transition:opacity .2s}}
 </style>
@@ -89,8 +89,8 @@ td.on,th.on{background:var(--tint);color:var(--fg);font-weight:600}
 <body>
 <main class="wrap">
   <header>
-    <h1>Convergence <em>Day</em></h1>
-    <p class="lede">Your dog ages faster than you do. Convergence Day is the date its age in human years catches up to yours. Enter both birthdays and your dog's expected adult weight.</p>
+    <h1>When is Convergence Day?</h1>
+    <p class="lede">Your dog ages faster than you. For one day, and one day only, you're the same age. Find yours.</p>
   </header>
 
   <form id="f" novalidate>
@@ -213,7 +213,7 @@ function render(){
     [((dog-you)/DAY/YR).toFixed(1),`${yn?esc(yn)+"'s":'your'} age when ${esc(dn||'the dog')} was born`]
   ].map(([b,s])=>`<div class="stat"><b>${b}</b><small>${s}</small></div>`).join('');
   const verb=diff<0?'hit':diff===0?'hit':'will hit';
-  lastText=`${dn||'My dog'} and ${yn||'I'} ${verb} Convergence Day on ${fmt(r.ms)}, both ${r.age.toFixed(1)} in human years.`;
+  lastText=`${dn||'My dog'} and ${yn||'I'} ${verb} Convergence Day on ${fmt(r.ms)}, both ${r.age.toFixed(1)} in human years. whenisconvergenceday.com`;
   $('shareRow').hidden=false;
   drawToday(you,dog,col,today,YOU,DOG);
   draw(you,dog,col,r,today);
@@ -257,9 +257,9 @@ function draw(you,dog,col,r,today){
   if(tNow>0&&tNow<x1)s+=`<line x1="${X(tNow)}" x2="${X(tNow)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--line)" stroke-dasharray="2 4"/><text x="${X(tNow)+5}" y="${m.t+12}" font-size="11" fill="var(--muted)" font-family="var(--body)">Today</text>`;
   const path=k=>'M'+pts.filter(p=>p[k]>=0).map(p=>`${X(p[0]).toFixed(1)},${Y(p[k]).toFixed(1)}`).join('L');
   s+=`<path d="${path(2)}" fill="none" stroke="var(--human)" stroke-width="1.75" stroke-linejoin="round"/>`;
-  s+=`<path d="${path(1)}" fill="none" stroke="var(--dog)" stroke-width="1.75" stroke-linejoin="round"/>`;
+  s+=`<path d="${path(1)}" fill="none" stroke="var(--dog)" stroke-width="2.5" stroke-linejoin="round"/>`;
   if(r){const cx=X(r.d/YR),cy=Y(r.age);
-    s+=`<circle cx="${cx}" cy="${cy}" r="5" fill="var(--bg)" stroke="var(--meet)" stroke-width="1.5"/>`;
+    s+=`<circle cx="${cx}" cy="${cy}" r="6" fill="var(--accent)" stroke="var(--bg)" stroke-width="2"/>`;
     const anchor=cx>W*0.65?'end':'start',dx=anchor==='end'?-12:12;
     s+=`<text x="${cx+dx}" y="${cy+22}" text-anchor="${anchor}" font-size="12" font-weight="500" fill="var(--fg)" font-family="var(--body)">${fmtShort(r.ms)}</text>`;}
   $('chart').innerHTML=s;
