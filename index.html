@@ -83,6 +83,7 @@ summary::after{content:"+";font-family:var(--body);font-size:1.1rem;color:var(--
 details[open] summary::after{content:"\2212"}
 .method{display:grid;gap:14px;margin-top:16px;max-width:62ch;color:var(--fg)}
 .method p{margin:0}
+.tblhead{margin:8px 0 -6px;font-size:1rem;font-weight:600;color:var(--fg)}
 .tbl{overflow-x:auto}
 table{border-collapse:collapse;font-size:.85rem;font-variant-numeric:tabular-nums;min-width:420px;width:100%}
 th,td{padding:6px 10px;text-align:right;border-bottom:1px solid var(--grid)}
@@ -144,6 +145,7 @@ td.on,th.on{background:var(--tint);color:var(--accent);font-weight:600}
       <p>Dogs don't age at one fixed rate. Every dog packs about 15 human years into its first year and about 24 by its second. After that, small dogs add roughly 4 human years per birthday while giant breeds add 7, so adult weight sets the curve.</p>
       <p>This calculator uses the widely published weight-based chart below. It picks a column from your dog's expected adult weight (20 lb and under, 21 to 50, 51 to 100, over 100), then interpolates day by day between birthdays. Years count as 365 days. Convergence Day is the first day your dog's human-equivalent age is equal to or greater than yours.</p>
       <p>The column cutoffs are hard edges, so a 50 lb and a 51 lb dog land on different curves. Treat the result as a fun estimate, not a veterinary one.</p>
+      <h3 class="tblhead">Dog age in human years</h3>
       <div class="tbl"><table id="tbl" aria-label="Human-equivalent age by dog age and adult weight"></table></div>
       <p class="hint">The chart runs to 50 dog years; the first 20 are shown.</p>
     </div>
